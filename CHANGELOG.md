@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.47.1] - 2026-10-30
+
+### Changed
+
+- Inspector `0.47.1` release
+
 ## [0.47.0] - 2026-10-22
 
 ### Changed
